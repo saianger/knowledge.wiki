@@ -1,4 +1,4 @@
-### ### # get running sql process id
+# get running sql process id
 select pid, trim(user_name), starttime, substring(query,1,40) 
 from stv_recents
 where status='Running';
